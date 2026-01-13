@@ -1,0 +1,9 @@
+LangGraph new Features to be implemented :-
+
+1. RAG for choosing database.
+2. Dealing with high-cardinality columns
+- Examples: CustomerName, SongTitle, Address, ArtistName.
+- These columns are harder to filter or match accurately because:
+    - Users may misspell names.
+    - There may be similar or duplicate entries.
+    - Queries may fail if the input doesn't match exactly.

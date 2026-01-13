@@ -1,0 +1,3868 @@
+{
+    "DATA_WIZARDS_PROJECT": {
+        "tables": {
+            "Addresses": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.Addresses",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "address1",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "address2",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Column_metadata": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.Column_metadata",
+                "row_count": 9,
+                "columns": [
+                    {
+                        "name": "Sr_No_",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Target_Field_Name_KPI",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Target_Field_Name_KPI_1",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DataType",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "SourceTable",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "SourceColumns",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Transformation",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "StartDate",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "EndDate",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Franchise": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.Franchise",
+                "row_count": 2,
+                "columns": [
+                    {
+                        "name": "FranchiseeID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeName",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Region",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ContactNumber",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Email",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Address",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CreatedAt",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "UpdatedAt",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "H_Customer": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.H_Customer",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "CustomerID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CustomerName",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CustomerEmail",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CustomerPhone",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CustomerAddress",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DateCreated",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "H_Franchisee": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.H_Franchisee",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "FranchiseeID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeName",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeLocation",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeContact",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DateCreated",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "H_Product": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.H_Product",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "ProductID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ProductName",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ProductCategory",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "UnitPrice",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DateAdded",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "L_CustProd": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.L_CustProd",
+                "row_count": 4,
+                "columns": [
+                    {
+                        "name": "CustomerID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ProductID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Quantity",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "UnitPrice",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DateSold",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "L_ProdFranchisee": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.L_ProdFranchisee",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "ProductID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeProductPrice",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "StockLevel",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Metadata_Table": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.Metadata_Table",
+                "row_count": 4,
+                "columns": [
+                    {
+                        "name": "Model_ID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Field_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Data_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Source_Table",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Source_Column",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Transformation_Logic",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "SQL_Template",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Model_Metadata": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.Model_Metadata",
+                "row_count": 12,
+                "columns": [
+                    {
+                        "name": "sr_no",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Objects",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "H_L_S",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Keys",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Datatype",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Relation",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "S_CustomerDetails": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.S_CustomerDetails",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "CustomerID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "TotalSpent",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "TotalOrders",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LastPurchaseDate",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "TeleSales": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.TeleSales",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "SaleID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FranchiseeID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "TransactionDate",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "TransactionAmt",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CustomerID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ProductID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "SalesRepID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "SaleStatus",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CreatedAt",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "UpdatedAt",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "model_metadata": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.model_metadata",
+                "row_count": 27,
+                "columns": [
+                    {
+                        "name": "sr_no",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Objects",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "H_L_S",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Keys",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Datatype",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Relation",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "start_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "end_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "model_metadata_src": {
+                "full_table_id": "DATA_WIZARDS_PROJECT.model_metadata_src",
+                "row_count": 12,
+                "columns": [
+                    {
+                        "name": "sr_no",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Objects",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "H_L_S",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Keys",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Datatype",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Relation",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "start_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "end_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            }
+        }
+    },
+    "DE_BQ": {
+        "tables": {
+            "DB_ORDER": {
+                "full_table_id": "DE_BQ.DB_ORDER",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "Work_Ord_Dtl",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_1_Num",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Rejected_Rsn_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Insert_Load_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LOB_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Succ_Pre_Check_Closure_Dt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Final_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Final_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": "%d/%m/%E4Y"
+                    },
+                    {
+                        "name": "Valid_From_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": "%d/%m/%E4Y"
+                    },
+                    {
+                        "name": "Add_Ord_Ref_Num",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Creation_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": "%d/%m/%E4Y"
+                    },
+                    {
+                        "name": "Rel_Work_Ord_Id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Cust_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Conv_Status_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": "%d/%m/%E4Y"
+                    },
+                    {
+                        "name": "Update_Load_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Servng_Sale_Org_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Conv_Status_Cd",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Type_Rsn_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_3_Num",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Current_Ind",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_2_Num",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Work_Ord_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Valid_Until_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": "%E4Y/%m/%d"
+                    }
+                ]
+            },
+            "DB_ORDER_Recovered": {
+                "full_table_id": "DE_BQ.DB_ORDER_Recovered",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "Work_Ord_Dtl",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_1_Num",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Rejected_Rsn_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Insert_Load_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LOB_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Succ_Pre_Check_Closure_Dt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Final_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Final_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Valid_From_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Add_Ord_Ref_Num",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Creation_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Rel_Work_Ord_Id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Cust_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Conv_Status_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Update_Load_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Servng_Sale_Org_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Conv_Status_Cd",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Type_Rsn_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_3_Num",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Current_Ind",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_2_Num",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Work_Ord_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Valid_Until_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "DB_TEST2": {
+                "full_table_id": "DE_BQ.DB_TEST2",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "ID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "INSERTION_DATE",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "DB_TEST3": {
+                "full_table_id": "DE_BQ.DB_TEST3",
+                "row_count": 5,
+                "columns": [
+                    {
+                        "name": "ID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "INSERTION_DATE",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "DB_TEST_TABLE": {
+                "full_table_id": "DE_BQ.DB_TEST_TABLE",
+                "row_count": 4,
+                "columns": [
+                    {
+                        "name": "ID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "INSERT_DT",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NEW_ID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "DELETION_SESSION_LOG": {
+                "full_table_id": "DE_BQ.DELETION_SESSION_LOG",
+                "row_count": 12,
+                "columns": [
+                    {
+                        "name": "Database_Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Table_Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Table_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Column_Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Retention_Period_Val",
+                        "data_type": "NUMERIC",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Retention_Period_UOM_Cd",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Filter_Condition_Txt",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Run_Frequency",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Actv_Cd",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Session_Id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Session_Start_Dttm",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Session_End_Dttm",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Rows_Deleted_Cnt",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Delete_Stmt_Txt",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Delete_Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "User_Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Insert_Load_Id",
+                        "data_type": "NUMERIC",
+                        "mode": "REQUIRED",
+                        "description": null
+                    }
+                ]
+            },
+            "D_SalesOrganization": {
+                "full_table_id": "DE_BQ.D_SalesOrganization",
+                "row_count": 2,
+                "columns": [
+                    {
+                        "name": "addresses",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "first_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "dob",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": "%E4Y-%m-%d"
+                    },
+                    {
+                        "name": "last_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Employee": {
+                "full_table_id": "DE_BQ.Employee",
+                "row_count": 2,
+                "columns": [
+                    {
+                        "name": "EmpId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": "SK"
+                    },
+                    {
+                        "name": "Ident1",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": "NK1"
+                    },
+                    {
+                        "name": "Ident2",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": "NK2"
+                    },
+                    {
+                        "name": "valid_from_dt",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": "SCD"
+                    },
+                    {
+                        "name": "valid_until_dt",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": "SCD"
+                    },
+                    {
+                        "name": "current_ind",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": "SCD"
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": "Name of employee"
+                    },
+                    {
+                        "name": "Segement",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": "segement of employee"
+                    },
+                    {
+                        "name": "Insert_load_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": "etl insert load id"
+                    },
+                    {
+                        "name": "Update_Load_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": "etl update load id"
+                    }
+                ]
+            },
+            "LOAD_PROTOCOL": {
+                "full_table_id": "DE_BQ.LOAD_PROTOCOL",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "LOAD_ID",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "TARGET_DATABASE_NAME",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "TARGET_TABLE_NAME",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "PROCESS_NAME",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "PROCESSING_STATUS",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "PROCESSING_TYPE_CD",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "PROCESSING_START_DTTM",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "PROCESSING_END_DTTM",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "PROCESSING_COMMENT_TXT",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Party": {
+                "full_table_id": "DE_BQ.Party",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "role",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "permanent",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "phoneNumbers",
+                        "data_type": "INTEGER",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "contactMedium",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "ProductSpecification": {
+                "full_table_id": "DE_BQ.ProductSpecification",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "productSpecType",
+                        "data_type": "RECORD",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "productSpecificationRelationship",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "name",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "localizedName",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "bundledProductSpecification",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "restriction",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "productSpecCharacteristic",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "externalId",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "expiredForSales",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "isBundle",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "description",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    }
+                ]
+            },
+            "RETENTION_FRAMEWORK_REFERNCE_BASE": {
+                "full_table_id": "DE_BQ.RETENTION_FRAMEWORK_REFERNCE_BASE",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "DB_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Table_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Table_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Column_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Data_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Column_Name_2",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Retention_Period_Val",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Retention_Period_UOM_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Filter_Condition_Txt_2",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Derived_Retention_Val",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Actv_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Status",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Delete_Stmt_Txt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Run_Frequency",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Seq_Num",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "RETENTION_META_REF": {
+                "full_table_id": "DE_BQ.RETENTION_META_REF",
+                "row_count": 4,
+                "columns": [
+                    {
+                        "name": "Dataset_Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Table_Name",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Table_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ref_Column_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Retention_Period_Val",
+                        "data_type": "NUMERIC",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Retention_Period_UOM_Cd",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Filter_Condition_Txt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Run_Frequency",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Actv_Cd",
+                        "data_type": "STRING",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Seq_Num",
+                        "data_type": "NUMERIC",
+                        "mode": "REQUIRED",
+                        "description": null
+                    }
+                ]
+            },
+            "RN_Authors": {
+                "full_table_id": "DE_BQ.RN_Authors",
+                "row_count": 92,
+                "columns": [
+                    {
+                        "name": "au_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_lname",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_fname",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_phone",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_city",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_state",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_zip",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_sex",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_salary",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_subject",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "RN_BookAuthor": {
+                "full_table_id": "DE_BQ.RN_BookAuthor",
+                "row_count": 25,
+                "columns": [
+                    {
+                        "name": "au_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "title_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "au_ord",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "royaltyper",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "RN_Books": {
+                "full_table_id": "DE_BQ.RN_Books",
+                "row_count": 18,
+                "columns": [
+                    {
+                        "name": "title_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "title",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "pub_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "price",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "advance",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "royalty",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ytd_sales",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "notes",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "pubdate",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "RN_City": {
+                "full_table_id": "DE_BQ.RN_City",
+                "row_count": 49,
+                "columns": [
+                    {
+                        "name": "city_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "city",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "region_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Ref_Meta_Table": {
+                "full_table_id": "DE_BQ.Ref_Meta_Table",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "Obj_Id",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident_Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Source_Obj",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Master_Obj_Id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Master_Ident_Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Master_Source_Obj",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Churn_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Churn_Valid_From_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Delete_Period_Start_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Processing_Status",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Insert_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Delete_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Insert_Load_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Update_Load_Id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "TEST_D_SEGMENT": {
+                "full_table_id": "DE_BQ.TEST_D_SEGMENT",
+                "row_count": 6,
+                "columns": [
+                    {
+                        "name": "Msisdn",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Month",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Segment",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "content_provider": {
+                "full_table_id": "DE_BQ.content_provider",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "CONTAINT_SK",
+                        "data_type": "NUMERIC",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "SHORT_NM",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DESC",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "employeedetails": {
+                "full_table_id": "DE_BQ.employeedetails",
+                "row_count": 9,
+                "columns": [
+                    {
+                        "name": "Employee_ID",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Employee_First_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Employee_Last_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Employee_Joining_Date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Employee_location",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "productOffering": {
+                "full_table_id": "DE_BQ.productOffering",
+                "row_count": 1,
+                "columns": [
+                    {
+                        "name": "relatedPartyRef",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingPriceGroup",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "mustBeBundled",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingCompositePrice",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "prodSpecCharValueUse",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingQualification",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "businessName",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "validFor",
+                        "data_type": "RECORD",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "primary",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingCharacteristic",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "bundledProdOfferGroupOption",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "isBundle",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "name",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "bundledProductOffering",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "localizedName",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "policy",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingPrice",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "description",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "externalId",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "excludedBundledProductSpec",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingType",
+                        "data_type": "RECORD",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "currency",
+                        "data_type": "RECORD",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "restriction",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "productOfferingTerm",
+                        "data_type": "RECORD",
+                        "mode": "REPEATED",
+                        "description": null
+                    },
+                    {
+                        "name": "id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "attachment",
+                        "data_type": "STRING",
+                        "mode": "REPEATED",
+                        "description": null
+                    }
+                ]
+            },
+            "try": {
+                "full_table_id": "DE_BQ.try",
+                "row_count": 2,
+                "columns": [
+                    {
+                        "name": "EmpId",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": " Ident1",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Ident2",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "valid_from_dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "valid_until_dt ",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "current_ind",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Segement",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Insert_load_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Update_Load_id",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "vw_D_Product_Latest_date": {
+                "full_table_id": "DE_BQ.vw_D_Product_Latest_date",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "serv_offer_sk",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "insert_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "RN",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "vw_dim_product": {
+                "full_table_id": "DE_BQ.vw_dim_product",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "Serv_Offer_SK",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "VALID_FROM_DT",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "VALID_UNTIL_DT",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Source_System_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Service_Code",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Serv_Offer_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Serv_Offer_Desc",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Eff_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Expir_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Conv_Status_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Conv_Status_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Vat_Rate_Cd",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Bw_Qty",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "RGU_Cnt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Inet_Cnt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Prem_TV_Cnt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Phone_Cnt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "BCS_Cnt",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LOB_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "vw_work_order_Final": {
+                "full_table_id": "DE_BQ.vw_work_order_Final",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "Work_Order_SK",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_SK",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Offering_SK",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Convered_Status_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Converged_Status_Dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Action_Type_Cd",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Quantity",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            }
+        }
+    },
+    "GenAI_dataset_asmita": {
+        "tables": {
+            "COPS_FCR": {
+                "full_table_id": "GenAI_dataset_asmita.COPS_FCR",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "agent_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "team_name",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_answered",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_offered",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_not_responded",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FCR",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "COPS_FCR_data": {
+                "full_table_id": "GenAI_dataset_asmita.COPS_FCR_data",
+                "row_count": 6,
+                "columns": [
+                    {
+                        "name": "dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "agent_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "team_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_answered",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_offered",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_not_responded",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FCR",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "COPS_FCR_data_src": {
+                "full_table_id": "GenAI_dataset_asmita.COPS_FCR_data_src",
+                "row_count": 6,
+                "columns": [
+                    {
+                        "name": "dt",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "agent_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "team_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_answered",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_offered",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "calls_not_responded",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FCR",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "credit_scoring": {
+                "full_table_id": "GenAI_dataset_asmita.credit_scoring",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "customer_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "score_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "credit_score",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "risk_category",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "customer_transactions": {
+                "full_table_id": "GenAI_dataset_asmita.customer_transactions",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "transaction_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "customer_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "transaction_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "amount",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "merchant",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "transaction_type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "fraud_detection": {
+                "full_table_id": "GenAI_dataset_asmita.fraud_detection",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "alert_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "transaction_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "alert_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "alert_type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "is_fraud",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "loan_applications": {
+                "full_table_id": "GenAI_dataset_asmita.loan_applications",
+                "row_count": 3,
+                "columns": [
+                    {
+                        "name": "application_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "customer_id",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "application_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "loan_amount",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "loan_type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "status",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            }
+        }
+    },
+    "UK_puzzle": {
+        "tables": {
+            "Customer_Details": {
+                "full_table_id": "UK_puzzle.Customer_Details",
+                "row_count": 18,
+                "columns": [
+                    {
+                        "name": "Customer_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_Code",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_signature_date",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Vodafone_signature_date",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Currency",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Contract_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Minimum_contract_term_amount",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Minimum_contract_term_unit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Renewal_Term",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Renewal_Term_Unit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Number_of_renewals",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Renewal_after_term_expiry",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Indefinite_duration",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Indefinite_number_of_renewals",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Customer_Details_1": {
+                "full_table_id": "UK_puzzle.Customer_Details_1",
+                "row_count": 15,
+                "columns": [
+                    {
+                        "name": "Customer_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_Code",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_signature_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Vodafone_signature_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Currency",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Contract_name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Minimum_contract_term_amount",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Minimum_contract_term_unit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Renewal_Term",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Renewal_Term_Unit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Number_of_renewals",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Renewal_after_term_expiry",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Indefinite_duration",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Indefinite_number_of_renewals",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Tariff_Details": {
+                "full_table_id": "UK_puzzle.Tariff_Details",
+                "row_count": 162,
+                "columns": [
+                    {
+                        "name": "Customer_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_Code",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Product_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Site_Number",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Primary_Secondary",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Access_Circuit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Bandwidth",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Access_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Router_Ownership",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Site_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Quantity",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Non_Recurring_Charge",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Recurring_Charge",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Fee_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Recurring_Charge_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Fee_Description",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Start_Date",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Term",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Term_Unit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Additional_details",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Charge Description",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Charge Calculation",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Applicable period",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Charge Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Charge frequency",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "New_Product_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "Tariff_Details_1": {
+                "full_table_id": "UK_puzzle.Tariff_Details_1",
+                "row_count": 135,
+                "columns": [
+                    {
+                        "name": "Customer_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Customer_Code",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Product_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Site_Number",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Primary_Secondary",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Access_Circuit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Bandwidth",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Access_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Router_Ownership",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Site_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Quantity",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Non_Recurring_Charge",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Recurring_Charge",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Fee_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Recurring_Charge_Type",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Fee_Description",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Start_Date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Term",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Term_Unit",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "Additional_details",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "New_Product_Name",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            }
+        }
+    },
+    "fraud": {
+        "tables": {
+            "fraud_data": {
+                "full_table_id": "fraud.fraud_data",
+                "row_count": 307511,
+                "columns": [
+                    {
+                        "name": "SK_ID_CURR",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "TARGET",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NAME_CONTRACT_TYPE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CODE_GENDER",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_OWN_CAR",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_OWN_REALTY",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CNT_CHILDREN",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_INCOME_TOTAL",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_CREDIT",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_ANNUITY",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_GOODS_PRICE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NAME_TYPE_SUITE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NAME_INCOME_TYPE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NAME_EDUCATION_TYPE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NAME_FAMILY_STATUS",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NAME_HOUSING_TYPE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REGION_POPULATION_RELATIVE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DAYS_BIRTH",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DAYS_EMPLOYED",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DAYS_REGISTRATION",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DAYS_ID_PUBLISH",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "OWN_CAR_AGE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_MOBIL",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_EMP_PHONE",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_WORK_PHONE",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_CONT_MOBILE",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_PHONE",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_EMAIL",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "OCCUPATION_TYPE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "CNT_FAM_MEMBERS",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REGION_RATING_CLIENT",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REGION_RATING_CLIENT_W_CITY",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "WEEKDAY_APPR_PROCESS_START",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "HOUR_APPR_PROCESS_START",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REG_REGION_NOT_LIVE_REGION",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REG_REGION_NOT_WORK_REGION",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVE_REGION_NOT_WORK_REGION",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REG_CITY_NOT_LIVE_CITY",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "REG_CITY_NOT_WORK_CITY",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVE_CITY_NOT_WORK_CITY",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ORGANIZATION_TYPE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "EXT_SOURCE_1",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "EXT_SOURCE_2",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "EXT_SOURCE_3",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "APARTMENTS_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "BASEMENTAREA_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "YEARS_BEGINEXPLUATATION_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "YEARS_BUILD_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "COMMONAREA_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ELEVATORS_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ENTRANCES_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLOORSMAX_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLOORSMIN_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LANDAREA_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVINGAPARTMENTS_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVINGAREA_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NONLIVINGAPARTMENTS_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NONLIVINGAREA_AVG",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "APARTMENTS_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "BASEMENTAREA_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "YEARS_BEGINEXPLUATATION_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "YEARS_BUILD_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "COMMONAREA_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ELEVATORS_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ENTRANCES_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLOORSMAX_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLOORSMIN_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LANDAREA_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVINGAPARTMENTS_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVINGAREA_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NONLIVINGAPARTMENTS_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NONLIVINGAREA_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "APARTMENTS_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "BASEMENTAREA_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "YEARS_BEGINEXPLUATATION_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "YEARS_BUILD_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "COMMONAREA_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ELEVATORS_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "ENTRANCES_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLOORSMAX_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLOORSMIN_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LANDAREA_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVINGAPARTMENTS_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "LIVINGAREA_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NONLIVINGAPARTMENTS_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "NONLIVINGAREA_MEDI",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FONDKAPREMONT_MODE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "HOUSETYPE_MODE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "TOTALAREA_MODE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "WALLSMATERIAL_MODE",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "EMERGENCYSTATE_MODE",
+                        "data_type": "BOOLEAN",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "OBS_30_CNT_SOCIAL_CIRCLE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DEF_30_CNT_SOCIAL_CIRCLE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "OBS_60_CNT_SOCIAL_CIRCLE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DEF_60_CNT_SOCIAL_CIRCLE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "DAYS_LAST_PHONE_CHANGE",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_2",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_3",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_4",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_5",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_6",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_7",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_8",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_9",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_10",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_11",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_12",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_13",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_14",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_15",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_16",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_17",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_18",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_19",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_20",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "FLAG_DOCUMENT_21",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_REQ_CREDIT_BUREAU_HOUR",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_REQ_CREDIT_BUREAU_DAY",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_REQ_CREDIT_BUREAU_WEEK",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_REQ_CREDIT_BUREAU_MON",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_REQ_CREDIT_BUREAU_QRT",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "AMT_REQ_CREDIT_BUREAU_YEAR",
+                        "data_type": "FLOAT",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            },
+            "weather": {
+                "full_table_id": "fraud.weather",
+                "row_count": 5,
+                "columns": [
+                    {
+                        "name": "month",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "weather",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    },
+                    {
+                        "name": "time",
+                        "data_type": "STRING",
+                        "mode": "NULLABLE",
+                        "description": null
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,20 @@
+ipykernel
+langchain
+langchain-community
+pypdf
+bs4
+requests
+pymupdf
+arxiv
+langchain-text-splitters
+jq
+langchain-core
+faiss-cpu
+langchain-chroma
+beautifulsoup4
+langchain_google_vertexai
+wikipedia
+langgraph
+langchain-google-genai
+sqlalchemy
+pip install pyppeteer

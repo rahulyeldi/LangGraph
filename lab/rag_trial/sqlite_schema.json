@@ -1,0 +1,1334 @@
+{
+    "Chinook": {
+        "tables": {
+            "Album": {
+                "full_table_id": "Chinook.Album",
+                "row_count": 347,
+                "columns": [
+                    {
+                        "name": "AlbumId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Title",
+                        "data_type": "NVARCHAR(160)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "ArtistId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "Artist": {
+                "full_table_id": "Chinook.Artist",
+                "row_count": 275,
+                "columns": [
+                    {
+                        "name": "ArtistId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "NVARCHAR(120)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "Customer": {
+                "full_table_id": "Chinook.Customer",
+                "row_count": 59,
+                "columns": [
+                    {
+                        "name": "CustomerId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "FirstName",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "LastName",
+                        "data_type": "NVARCHAR(20)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Company",
+                        "data_type": "NVARCHAR(80)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Address",
+                        "data_type": "NVARCHAR(70)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "City",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "State",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Country",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "PostalCode",
+                        "data_type": "NVARCHAR(10)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Phone",
+                        "data_type": "NVARCHAR(24)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Fax",
+                        "data_type": "NVARCHAR(24)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Email",
+                        "data_type": "NVARCHAR(60)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "SupportRepId",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "Employee": {
+                "full_table_id": "Chinook.Employee",
+                "row_count": 8,
+                "columns": [
+                    {
+                        "name": "EmployeeId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "LastName",
+                        "data_type": "NVARCHAR(20)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "FirstName",
+                        "data_type": "NVARCHAR(20)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Title",
+                        "data_type": "NVARCHAR(30)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "ReportsTo",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "BirthDate",
+                        "data_type": "DATETIME",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "HireDate",
+                        "data_type": "DATETIME",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Address",
+                        "data_type": "NVARCHAR(70)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "City",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "State",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Country",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "PostalCode",
+                        "data_type": "NVARCHAR(10)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Phone",
+                        "data_type": "NVARCHAR(24)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Fax",
+                        "data_type": "NVARCHAR(24)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Email",
+                        "data_type": "NVARCHAR(60)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "Genre": {
+                "full_table_id": "Chinook.Genre",
+                "row_count": 25,
+                "columns": [
+                    {
+                        "name": "GenreId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "NVARCHAR(120)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "Invoice": {
+                "full_table_id": "Chinook.Invoice",
+                "row_count": 412,
+                "columns": [
+                    {
+                        "name": "InvoiceId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "CustomerId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "InvoiceDate",
+                        "data_type": "DATETIME",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "BillingAddress",
+                        "data_type": "NVARCHAR(70)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "BillingCity",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "BillingState",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "BillingCountry",
+                        "data_type": "NVARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "BillingPostalCode",
+                        "data_type": "NVARCHAR(10)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Total",
+                        "data_type": "NUMERIC(10,2)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "InvoiceLine": {
+                "full_table_id": "Chinook.InvoiceLine",
+                "row_count": 2240,
+                "columns": [
+                    {
+                        "name": "InvoiceLineId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "InvoiceId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "TrackId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "UnitPrice",
+                        "data_type": "NUMERIC(10,2)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Quantity",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "MediaType": {
+                "full_table_id": "Chinook.MediaType",
+                "row_count": 5,
+                "columns": [
+                    {
+                        "name": "MediaTypeId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "NVARCHAR(120)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "Playlist": {
+                "full_table_id": "Chinook.Playlist",
+                "row_count": 18,
+                "columns": [
+                    {
+                        "name": "PlaylistId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "NVARCHAR(120)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "PlaylistTrack": {
+                "full_table_id": "Chinook.PlaylistTrack",
+                "row_count": 8715,
+                "columns": [
+                    {
+                        "name": "PlaylistId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "TrackId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "Track": {
+                "full_table_id": "Chinook.Track",
+                "row_count": 3503,
+                "columns": [
+                    {
+                        "name": "TrackId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Name",
+                        "data_type": "NVARCHAR(200)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "AlbumId",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "MediaTypeId",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "GenreId",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Composer",
+                        "data_type": "NVARCHAR(220)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "Milliseconds",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "Bytes",
+                        "data_type": "INTEGER",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "UnitPrice",
+                        "data_type": "NUMERIC(10,2)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            }
+        }
+    },
+    "employee": {
+        "tables": {
+            "employee": {
+                "full_table_id": "employee.employee",
+                "row_count": 1000,
+                "columns": [
+                    {
+                        "name": "emp_no",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "birth_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "first_name",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_name",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "gender",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "hire_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "department": {
+                "full_table_id": "employee.department",
+                "row_count": 9,
+                "columns": [
+                    {
+                        "name": "dept_no",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "dept_name",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "dept_manager": {
+                "full_table_id": "employee.dept_manager",
+                "row_count": 16,
+                "columns": [
+                    {
+                        "name": "emp_no",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "dept_no",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "from_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "to_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "dept_emp": {
+                "full_table_id": "employee.dept_emp",
+                "row_count": 1103,
+                "columns": [
+                    {
+                        "name": "emp_no",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "dept_no",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "from_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "to_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "title": {
+                "full_table_id": "employee.title",
+                "row_count": 1470,
+                "columns": [
+                    {
+                        "name": "emp_no",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "title",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "from_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "to_date",
+                        "data_type": "DATE",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "salary": {
+                "full_table_id": "employee.salary",
+                "row_count": 9488,
+                "columns": [
+                    {
+                        "name": "emp_no",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "amount",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "from_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "to_date",
+                        "data_type": "DATE",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "expected_value": {
+                "full_table_id": "employee.expected_value",
+                "row_count": 6,
+                "columns": [
+                    {
+                        "name": "table_name",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "recs",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "crc_md5",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "found_value": {
+                "full_table_id": "employee.found_value",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "table_name",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "recs",
+                        "data_type": "INTEGER",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "crc_md5",
+                        "data_type": "TEXT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "tchecksum": {
+                "full_table_id": "employee.tchecksum",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "chk",
+                        "data_type": "TEXT",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            }
+        }
+    },
+    "sakila": {
+        "tables": {
+            "actor": {
+                "full_table_id": "sakila.actor",
+                "row_count": 200,
+                "columns": [
+                    {
+                        "name": "actor_id",
+                        "data_type": "numeric",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "first_name",
+                        "data_type": "VARCHAR(45)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_name",
+                        "data_type": "VARCHAR(45)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "country": {
+                "full_table_id": "sakila.country",
+                "row_count": 109,
+                "columns": [
+                    {
+                        "name": "country_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "country",
+                        "data_type": "VARCHAR(50)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "city": {
+                "full_table_id": "sakila.city",
+                "row_count": 600,
+                "columns": [
+                    {
+                        "name": "city_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "city",
+                        "data_type": "VARCHAR(50)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "country_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "address": {
+                "full_table_id": "sakila.address",
+                "row_count": 603,
+                "columns": [
+                    {
+                        "name": "address_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "address",
+                        "data_type": "VARCHAR(50)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "address2",
+                        "data_type": "VARCHAR(50)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "district",
+                        "data_type": "VARCHAR(20)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "city_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "postal_code",
+                        "data_type": "VARCHAR(10)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "phone",
+                        "data_type": "VARCHAR(20)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "language": {
+                "full_table_id": "sakila.language",
+                "row_count": 6,
+                "columns": [
+                    {
+                        "name": "language_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "name",
+                        "data_type": "CHAR(20)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "category": {
+                "full_table_id": "sakila.category",
+                "row_count": 16,
+                "columns": [
+                    {
+                        "name": "category_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "name",
+                        "data_type": "VARCHAR(25)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "customer": {
+                "full_table_id": "sakila.customer",
+                "row_count": 599,
+                "columns": [
+                    {
+                        "name": "customer_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "store_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "first_name",
+                        "data_type": "VARCHAR(45)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_name",
+                        "data_type": "VARCHAR(45)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "email",
+                        "data_type": "VARCHAR(50)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "address_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "active",
+                        "data_type": "CHAR(1)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "create_date",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "film": {
+                "full_table_id": "sakila.film",
+                "row_count": 1000,
+                "columns": [
+                    {
+                        "name": "film_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "title",
+                        "data_type": "VARCHAR(255)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "description",
+                        "data_type": "BLOB SUB_TYPE TEXT",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "release_year",
+                        "data_type": "VARCHAR(4)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "language_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "original_language_id",
+                        "data_type": "SMALLINT",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "rental_duration",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "rental_rate",
+                        "data_type": "DECIMAL(4,2)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "length",
+                        "data_type": "SMALLINT",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "replacement_cost",
+                        "data_type": "DECIMAL(5,2)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "rating",
+                        "data_type": "VARCHAR(10)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "special_features",
+                        "data_type": "VARCHAR(100)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "film_actor": {
+                "full_table_id": "sakila.film_actor",
+                "row_count": 5462,
+                "columns": [
+                    {
+                        "name": "actor_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "film_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "film_category": {
+                "full_table_id": "sakila.film_category",
+                "row_count": 1000,
+                "columns": [
+                    {
+                        "name": "film_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "category_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "film_text": {
+                "full_table_id": "sakila.film_text",
+                "row_count": 0,
+                "columns": [
+                    {
+                        "name": "film_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "title",
+                        "data_type": "VARCHAR(255)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "description",
+                        "data_type": "BLOB SUB_TYPE TEXT",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    }
+                ]
+            },
+            "inventory": {
+                "full_table_id": "sakila.inventory",
+                "row_count": 4581,
+                "columns": [
+                    {
+                        "name": "inventory_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "film_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "store_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "staff": {
+                "full_table_id": "sakila.staff",
+                "row_count": 2,
+                "columns": [
+                    {
+                        "name": "staff_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "first_name",
+                        "data_type": "VARCHAR(45)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_name",
+                        "data_type": "VARCHAR(45)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "address_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "picture",
+                        "data_type": "BLOB",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "email",
+                        "data_type": "VARCHAR(50)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "store_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "active",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "username",
+                        "data_type": "VARCHAR(16)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "password",
+                        "data_type": "VARCHAR(40)",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "store": {
+                "full_table_id": "sakila.store",
+                "row_count": 2,
+                "columns": [
+                    {
+                        "name": "store_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "manager_staff_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "address_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "payment": {
+                "full_table_id": "sakila.payment",
+                "row_count": 16049,
+                "columns": [
+                    {
+                        "name": "payment_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "customer_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "staff_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "rental_id",
+                        "data_type": "INT",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "amount",
+                        "data_type": "DECIMAL(5,2)",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "payment_date",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            },
+            "rental": {
+                "full_table_id": "sakila.rental",
+                "row_count": 16044,
+                "columns": [
+                    {
+                        "name": "rental_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "rental_date",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "inventory_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "customer_id",
+                        "data_type": "INT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "return_date",
+                        "data_type": "TIMESTAMP",
+                        "mode": "NULLABLE",
+                        "description": ""
+                    },
+                    {
+                        "name": "staff_id",
+                        "data_type": "SMALLINT",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    },
+                    {
+                        "name": "last_update",
+                        "data_type": "TIMESTAMP",
+                        "mode": "REQUIRED",
+                        "description": ""
+                    }
+                ]
+            }
+        }
+    }
+}
